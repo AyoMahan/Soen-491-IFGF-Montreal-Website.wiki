@@ -10,4 +10,8 @@ to run tests
 
 npx vitest
 
-Coverage
+Coverage for iteration 3
+
+![image](https://github.com/user-attachments/assets/0ee5e49c-b3d2-45cc-a441-5f9f27ed4b5d)
+
+More work to be done, not all the View pages or the components have their corresponding tests. To be implemented in the future
