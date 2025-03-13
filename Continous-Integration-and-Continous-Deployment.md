@@ -32,3 +32,12 @@ Builds the Docker image
 Pushes the image to Docker Hub
 
 4. The image is now ready for deployment to a hosted server(for future iterations)
+
+
+![image](https://github.com/user-attachments/assets/63088e0a-9d99-407c-b832-71b950a7640b)
+
+![image](https://github.com/user-attachments/assets/c8658c7b-d172-41c5-a38b-271a8ef6fe07)
+
+![image](https://github.com/user-attachments/assets/c02cac3b-f1ae-4e45-96e6-273ffc436c0e)
+
+
