@@ -11,7 +11,7 @@ express
 nodemailer
 cors
 
-##CICD
+## CICD
 
 Github actions
 Docker
