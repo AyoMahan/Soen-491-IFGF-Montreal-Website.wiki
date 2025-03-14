@@ -11,4 +11,10 @@ express
 nodemailer
 cors
 
+CICD
+
+Github actions
+Docker
+Vercel
+
 
